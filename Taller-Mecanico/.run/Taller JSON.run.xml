@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Taller JSON" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="org.iesalandalus.programacion.tallermecanico.Main" />
+    <module name="TallerMecanico.main" />
+    <option name="PROGRAM_PARAMETERS" value="-vtexto" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
